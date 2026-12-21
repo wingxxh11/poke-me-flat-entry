@@ -10,8 +10,8 @@ both of them. "Risen" and "flat" carry the double meaning.
 import os
 
 LINE = (
-    "Five more minutes, please: I'm bread dough, and if you "
-    "poke me before I've risen, we both get a flat morning."
+    "Five more minutes, please: I'm bread dough, and if you poke "
+    "me before I've risen, we both get a flat morning."
 )
 
 
